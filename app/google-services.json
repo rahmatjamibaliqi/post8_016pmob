@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "763072187170",
+    "firebase_url": "https://dbpmob-f7542-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "dbpmob-f7542",
+    "storage_bucket": "dbpmob-f7542.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:763072187170:android:b18eb50649f77ccc94337b",
+        "android_client_info": {
+          "package_name": "com.pmob.firebase_016"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4lLQrd7MrYLUzejMDy6lyYC0p8EZfizc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:763072187170:android:c6e9442490efeaf594337b",
+        "android_client_info": {
+          "package_name": "com.rahmat.post8_016pmob"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4lLQrd7MrYLUzejMDy6lyYC0p8EZfizc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
